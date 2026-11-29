@@ -31,6 +31,6 @@ public class AbilityComp_AbilityGroup : AbilityComp
     public override void PostExposeData()
     {
         base.PostExposeData();
-        Scribe_Values.Look(ref IsSelected, "IsSelected", Props.IsDefault);
+        Scribe_Values.Look(ref IsSelected, "isSelected", Props.IsDefault);
     }
 }

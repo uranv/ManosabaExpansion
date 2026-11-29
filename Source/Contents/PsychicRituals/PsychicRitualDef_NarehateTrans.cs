@@ -1,3 +1,4 @@
+using UnityEngine;
 using RimWorld;
 using Verse;
 using Verse.AI.Group;
@@ -17,9 +18,9 @@ public class PsychicRitualDef_NarehateTrans : PsychicRitualDef_InvocationCircle
     // 结果描述预览
     public override TaggedString OutcomeDescription(FloatRange qualityRange, string qualityNumber, PsychicRitualRoleAssignments assignments)
     {
-        float minSev = SeverityFromQualityCurve.Evaluate(qualityRange.min);
-        float maxSev = SeverityFromQualityCurve.Evaluate(qualityRange.max);
-        return outcomeDescription.Formatted(minSev.ToString("0.##"), maxSev.ToString("0.##"));
+        var minDays = SeverityFromQualityCurve.Evaluate(qualityRange.min) / 100f * ManosabaMod.Settings.MutantFullCircle;
+        var maxDays = SeverityFromQualityCurve.Evaluate(qualityRange.max) / 100f * ManosabaMod.Settings.MutantFullCircle;
+        return outcomeDescription.Formatted(Mathf.Approximately(minDays, maxDays) ? minDays.ToString("0.#") : $"{minDays:0.#}~{maxDays:0.#}");
     }
     // 重写候选人池：添加魔女残骸 mutant
     public override PsychicRitualCandidatePool FindCandidatePool()

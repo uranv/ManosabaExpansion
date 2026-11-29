@@ -15,18 +15,19 @@ public class HediffCompProperties_YukiDummy : HediffCompProperties
     }
 }
 
+// Member names are save values. Keep them lowercase to read saves from earlier versions.
 public enum YukiForm
 {
-    Unknow,
-    Vis,
-    Col
+    unknow,
+    vis,
+    col
 }
 
 public class HediffComp_YukiDummy : HediffComp
 {
     private HediffCompProperties_YukiDummy Props => (HediffCompProperties_YukiDummy)props;
     private const int TickInterval = 1800;
-    public YukiForm Form = YukiForm.Unknow;
+    public YukiForm Form = YukiForm.unknow;
 
     // 等待健康系统统一移除，让其他 Comp 的添加回调先执行完毕。
     private bool _shouldRemove;
@@ -36,7 +37,7 @@ public class HediffComp_YukiDummy : HediffComp
     public override void CompExposeData()
     {
         base.CompExposeData();
-        Scribe_Values.Look(ref Form, "form", YukiForm.Unknow);
+        Scribe_Values.Look(ref Form, "form", YukiForm.unknow);
     }
 
     public override void CopyFrom(HediffComp other)
@@ -86,8 +87,8 @@ public class HediffComp_YukiDummy : HediffComp
     {
         get
         {
-            var state = Form == YukiForm.Col ? "COL" :
-                Form == YukiForm.Vis ? "VIS" :
+            var state = Form == YukiForm.col ? "COL" :
+                Form == YukiForm.vis ? "VIS" :
                 "ERR";
             return state;
         }
@@ -99,7 +100,7 @@ public class HediffComp_YukiDummy : HediffComp
         switch (Form)
         {
             // 维护 Yuki 的特殊 Hediff
-            case YukiForm.Col:
+            case YukiForm.col:
             {
                 var hasHediff = Pawn.health.hediffSet.HasHediff(Props.ColonistHediff);
                 var hasHiddenHediff = Pawn.health.hediffSet.HasHediff(Props.ColonistHiddenHediff);
@@ -107,7 +108,7 @@ public class HediffComp_YukiDummy : HediffComp
                 if (!hasHiddenHediff) Pawn.health.AddHediff(Props.ColonistHiddenHediff);
                 break;
             }
-            case YukiForm.Vis:
+            case YukiForm.vis:
             {
                 var hasVisitorHediff = Pawn.health.hediffSet.HasHediff(Props.VisitorHediff);
                 var hasVisitorHiddenHediff = Pawn.health.hediffSet.HasHediff(Props.VisitorHiddenHediff);
@@ -115,14 +116,14 @@ public class HediffComp_YukiDummy : HediffComp
                 if (!hasVisitorHiddenHediff) Pawn.health.AddHediff(Props.VisitorHiddenHediff);
                 break;
             }
-            case YukiForm.Unknow:
+            case YukiForm.unknow:
             default:
             {
                 // 只在类型缺失时兼容旧存档；成功恢复后交由下次维护处理。
                 var kind = Pawn.kindDef;
-                Form = kind == ModDefOf.UmPawnKindYukiColonist ? YukiForm.Col :
-                    kind == ModDefOf.UmPawnKindYukiVisitor ? YukiForm.Vis : YukiForm.Unknow;
-                _shouldRemove = Form == YukiForm.Unknow;
+                Form = kind == ModDefOf.UmPawnKindYukiColonist ? YukiForm.col :
+                    kind == ModDefOf.UmPawnKindYukiVisitor ? YukiForm.vis : YukiForm.unknow;
+                _shouldRemove = Form == YukiForm.unknow;
                 return false;
             }
         }

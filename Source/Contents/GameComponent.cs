@@ -56,10 +56,10 @@ public class ManosabaGameComponent : GameComponent
     // 存档读写
     public override void ExposeData()
     {
-        Scribe_Values.Look(ref IsAburiBinUnlocked, "IsAburiBinUnlocked", false);
-        Scribe_Values.Look(ref IsSimpleSpearUnlocked, "IsSimpleSpearUnlocked", false);
-        Scribe_Values.Look(ref IsYukiVisited, "IsYukiVisited", false);
-        Scribe_Values.Look(ref IsCorpseDropped, "IsCorpseDropped", false);
-        Scribe_Values.Look(ref CachedQuality,"CachedQuality",0);
+        Scribe_Values.Look(ref IsAburiBinUnlocked, "isAburiBinUnlocked", false);
+        Scribe_Values.Look(ref IsSimpleSpearUnlocked, "isSimpleSpearUnlocked", false);
+        Scribe_Values.Look(ref IsYukiVisited, "isYukiVisited", false);
+        Scribe_Values.Look(ref IsCorpseDropped, "isCorpseDropped", false);
+        Scribe_Values.Look(ref CachedQuality,"cachedQuality",0);
     }
 }

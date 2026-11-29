@@ -130,7 +130,7 @@ public static class YukiGeneralUtils
         p.apparel.Wear((Apparel)cloth, locked: true);
         // 在添加回调维护状态前，明确指定生成类型。
         var yukiDummy = HediffMaker.MakeHediff(ModDefOf.UmHediffYukiDummy, p);
-        yukiDummy.TryGetComp<HediffComp_YukiDummy>().Form = isColonist ? YukiForm.Col : YukiForm.Vis;
+        yukiDummy.TryGetComp<HediffComp_YukiDummy>().Form = isColonist ? YukiForm.col : YukiForm.vis;
         p.health.AddHediff(yukiDummy);
 
         // 非殖民者添加对话组件

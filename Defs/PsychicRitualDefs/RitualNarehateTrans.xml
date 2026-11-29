@@ -21,13 +21,11 @@
             <count>1</count>
         </requiredOffering>
         <SeverityFromQualityCurve>
+            <!-- 补充量为控制时长上限的百分比 -->
             <points>
                 <li>(0, 10)</li>
-                <!-- 最低控制 10% 即 10 天 -->
                 <li>(0.5, 45)</li>
-                <!-- 中等控制 45% 即 45 天 -->
-                <li>(1, 75)</li>
-                <!-- 最高控制 75% 即 75 天 -->
+                <li>(1, 90)</li>
             </points>
         </SeverityFromQualityCurve>
     </PsychicRitualDef>

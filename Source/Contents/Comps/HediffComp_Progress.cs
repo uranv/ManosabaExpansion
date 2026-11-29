@@ -20,8 +20,8 @@ public class HediffComp_Progress : HediffComp
     public override void CompExposeData()
     {
         base.CompExposeData();
-        Scribe_Values.Look(ref IsFinished, "IsFinished", false);
-        Scribe_Values.Look(ref IsDisplay, "IsDisplay", false);
+        Scribe_Values.Look(ref IsFinished, "isFinished", false);
+        Scribe_Values.Look(ref IsDisplay, "isDisplay", false);
     }
 
 
