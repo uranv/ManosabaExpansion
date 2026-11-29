@@ -76,6 +76,11 @@
             <bodyPartGroups>
                 <li>UmBodyPartGroupNarehateFace</li>
             </bodyPartGroups>
+            <renderSkipFlags>
+                <li>Hair</li>
+                <li>Beard</li>
+                <li>Eyes</li>
+            </renderSkipFlags>
             <renderNodeProperties>
                 <li>
                     <debugLabel>Narehate hood</debugLabel>

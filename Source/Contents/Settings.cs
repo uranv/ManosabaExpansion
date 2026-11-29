@@ -39,7 +39,7 @@ public class ManosabaModSettings : ModSettings
 
 
     // 魔女变种人控制时间
-    public float MutantFullCircle = 100.0f;  // HediffComp_Countdown_Mutant
+    public float MutantFullCircle = 45.0f;  // HediffComp_Countdown_Mutant
     // 魔女安息仪式设置
     public float ThresholdMinusOne = 25;  // PsychicRitualDef_Sabbat
     public float ThresholdZero = 55;  // PsychicRitualDef_Sabbat
@@ -77,7 +77,7 @@ public class ManosabaModSettings : ModSettings
         Scribe_Values.Look(ref PostAllowHeal, "postAllowHeal", true);
 
 
-        Scribe_Values.Look(ref MutantFullCircle, "mutantFullCircle", 100.0f);
+        Scribe_Values.Look(ref MutantFullCircle, "mutantFullCircle", 45.0f);
         Scribe_Values.Look(ref ThresholdMinusOne, "thresholdMinusOne", 25);
         Scribe_Values.Look(ref ThresholdZero, "thresholdZero", 55);
         Scribe_Values.Look(ref ThresholdPlusOne, "thresholdPlusOne", 85);
@@ -705,7 +705,7 @@ public class ManosabaMod : Mod
         );
         if (Widgets.ButtonText(buttonRect, buttonLabel))
         {
-            Settings.MutantFullCircle = 100f;
+            Settings.MutantFullCircle = 45f;
             Settings.ThresholdMinusOne = 25f;
             Settings.ThresholdZero = 55f;
             Settings.ThresholdPlusOne = 85f;

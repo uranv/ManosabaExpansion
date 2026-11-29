@@ -28,6 +28,52 @@ public static class Patch_NarehateApparelSlots
     }
 }
 
+[HarmonyPatch(typeof(PawnRenderNode), nameof(PawnRenderNode.AppendRequests))]
+public static class Patch_NarehateApparelHideSkin
+{
+    public static void Prefix(List<PawnGraphicDrawRequest> requests, out int __state)
+    {
+        __state = requests.Count;
+    }
+
+    public static void Postfix(PawnRenderNode __instance, PawnDrawParms parms, List<PawnGraphicDrawRequest> requests,
+        int __state)
+    {
+        var tag = __instance.Props.tagDef;
+        if (tag != PawnRenderNodeTagDefOf.Head && tag != PawnRenderNodeTagDefOf.Body) return;
+        var worn = parms.pawn.apparel?.WornApparel;
+        if (worn == null) return;
+
+        // Hide the skin only when the hood or robe is drawn over it.
+        var covered = tag == PawnRenderNodeTagDefOf.Head
+            ? PawnRenderNodeWorker_Apparel_Head.HeadgearVisible(parms) &&
+              worn.Any(apparel => apparel.def == ModDefOf.UmThingApparelNarehateHood)
+            : tag == PawnRenderNodeTagDefOf.Body && parms.flags.FlagSet(PawnRenderFlags.Clothes) &&
+              worn.Any(apparel => apparel.def == ModDefOf.UmThingApparelNarehateRobe) &&
+              worn.All(apparel => apparel.def != ModDefOf.UmThingApparelYukiDress);
+        if (!covered) return;
+
+        // The subtree also holds skin layers from other mods, such as Facial Animation face parts.
+        // Keep apparel and overlays such as wounds, firefoam, and status icons.
+        for (var i = requests.Count - 1; i >= __state; i--)
+        {
+            var node = requests[i].node;
+            if (node.Props is PawnRenderNodeProperties_Overlay) continue;
+
+            var underApparel = false;
+            for (var ancestor = node; ancestor != __instance; ancestor = ancestor.parent)
+            {
+                if (ancestor.Props.tagDef != PawnRenderNodeTagDefOf.ApparelHead &&
+                    ancestor.Props.tagDef != PawnRenderNodeTagDefOf.ApparelBody) continue;
+                underApparel = true;
+                break;
+            }
+
+            if (!underApparel) requests.RemoveAt(i);
+        }
+    }
+}
+
 [HarmonyPatch]
 public static class Patch_NarehateApparelRendering
 {
