@@ -17,14 +17,14 @@
 
     <!-- <UmAbilityMutantLongjump.label>残骸跳跃</UmAbilityMutantLongjump.label> -->
     <UmAbilityMutantLongjump.label>なれはてロングジャンプ</UmAbilityMutantLongjump.label>
-    <!-- <UmAbilityMutantLongjump.description>命令残骸利用其超凡的身体能力跳跃到远处，消耗微量洗脑控制时间。</UmAbilityMutantLongjump.description> -->
-    <UmAbilityMutantLongjump.description>なれはてに命じ、その超常的な身体能力を利用して遠方へ跳躍させる。わずかな洗脳の制御時間を消費する。</UmAbilityMutantLongjump.description>
+    <!-- <UmAbilityMutantLongjump.description>命令残骸利用超凡的身体能力跳到远处，消耗微量控制时间。</UmAbilityMutantLongjump.description> -->
+    <UmAbilityMutantLongjump.description>なれはてに命じ、超常的な身体能力で遠くまで跳躍させます。わずかな制御時間を消費します。</UmAbilityMutantLongjump.description>
     <!-- <UmAbilityMutantLongjump.verbProperties.label>跳跃</UmAbilityMutantLongjump.verbProperties.label> -->
     <UmAbilityMutantLongjump.verbProperties.label>ジャンプ</UmAbilityMutantLongjump.verbProperties.label>
     
     <!-- <UmAbilityMutantHealing.label>极速治疗</UmAbilityMutantHealing.label> -->
     <UmAbilityMutantHealing.label>急速治癒</UmAbilityMutantHealing.label>
-    <!-- <UmAbilityMutantHealing.description>将受控制的残骸体内的魔女因子激发至极限，获得超乎想象的愈合能力，即使失去知觉仍然可以使用，代价是消耗大量洗脑控制时间。</UmAbilityMutantHealing.description> -->
-    <UmAbilityMutantHealing.description>制御下のなれはての体内にある魔女の因子を極限まで活性化させ、想像を絶する治癒能力を得る。意識を失っていても使用できるが、代償として大量の洗脳の制御時間を消費する。</UmAbilityMutantHealing.description>
+    <!-- <UmAbilityMutantHealing.description>激发受控残骸体内的魔女因子，减轻所受伤害，并加快伤口愈合和残缺部位再生。消耗大量控制时间，倒地时仍可使用。</UmAbilityMutantHealing.description> -->
+    <UmAbilityMutantHealing.description>なれはての体内にある魔女の因子を活性化し、被ダメージを軽減して、傷の治癒と欠損した部位の再生を早めます。大量の制御時間を消費します。ダウン中も使用できます。</UmAbilityMutantHealing.description>
 
 </LanguageData>

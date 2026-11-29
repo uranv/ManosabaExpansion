@@ -86,7 +86,7 @@
     <HediffDef>
         <defName>UmHediffMutantDraft</defName>
         <label>draft command</label>
-        <description>A controlled narehate displays a visual effect while drafted and gains combat bonuses when wearing a narehate hood. Drafting makes control time run down 50% faster.</description>
+        <description>A controlled narehate displays a visual effect while drafted and gains combat bonuses when wearing a narehate hood. Drafting doubles the rate at which control time runs down.</description>
         <hediffClass>HediffWithComps</hediffClass>
         <defaultLabelColor>(0.52, 1, 0.95)</defaultLabelColor>
         <isBad>false</isBad>

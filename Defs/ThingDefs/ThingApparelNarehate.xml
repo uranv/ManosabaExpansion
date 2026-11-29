@@ -58,11 +58,12 @@
         <label>narehate hood</label>
         <description>The standard hood for controlled narehates. It enhances the wearer’s abilities.\n\nEquipment effects:\n  - Slows control time decay by 25%\n  - Improves combat abilities while drafted\n  - Hides other headgear</description>
         <graphicData>
-            <texPath>things/pawn/humanlike/apparel/NarehateMask/NarehateMask_south</texPath>
+            <texPath>things/pawn/humanlike/apparel/narehate/Hood/Hood_south</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <costList>
-            <Bioferrite>15</Bioferrite>
+            <Bioferrite>30</Bioferrite>
+            <MindNumbSerum>2</MindNumbSerum>
         </costList>
         <statBases>
             <Mass>0.5</Mass>
@@ -80,7 +81,7 @@
                     <debugLabel>Narehate hood</debugLabel>
                     <workerClass>PawnRenderNodeWorker_Apparel_Head</workerClass>
                     <parentTagDef>ApparelHead</parentTagDef>
-                    <texPath>things/pawn/humanlike/apparel/NarehateMask/NarehateMask</texPath>
+                    <texPath>things/pawn/humanlike/apparel/narehate/Hood/Hood</texPath>
                     <baseLayer>95</baseLayer>
                 </li>
             </renderNodeProperties>
@@ -90,13 +91,14 @@
     <ThingDef ParentName="UmApparelNarehateBase">
         <defName>UmThingApparelNarehateRobe</defName>
         <label>narehate robe</label>
-        <description>The standard robe for controlled narehates. It enhances the wearer’s abilities.\n\nEquipment effects:\n  - Halves the control time spent on abilities\n  - Hides other body apparel</description>
+        <description>The standard robe for controlled narehates. It enhances the wearer’s abilities.\n\nEquipment effects:\n  - Halves the base control time spent on abilities\n  - Hides other body apparel</description>
         <graphicData>
-            <texPath>things/pawn/humanlike/apparel/NarehateMantle/NarehateMantle_Thin_south</texPath>
+            <texPath>things/pawn/humanlike/apparel/narehate/Robe/Robe_Thin_south</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <costList>
-            <Bioferrite>30</Bioferrite>
+            <Bioferrite>80</Bioferrite>
+            <Synthread>30</Synthread>
         </costList>
         <statBases>
             <Mass>1.5</Mass>
@@ -111,7 +113,7 @@
                     <debugLabel>Narehate robe</debugLabel>
                     <workerClass>UranvManosaba.Contents.Visuals.PawnRenderNodeWorker_NarehateRobe</workerClass>
                     <parentTagDef>ApparelBody</parentTagDef>
-                    <texPath>things/pawn/humanlike/apparel/NarehateMantle/NarehateMantle_Thin</texPath>
+                    <texPath>things/pawn/humanlike/apparel/narehate/Robe/Robe_Thin</texPath>
                     <baseLayer>48</baseLayer>
                 </li>
             </renderNodeProperties>

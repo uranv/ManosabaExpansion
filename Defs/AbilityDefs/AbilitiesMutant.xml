@@ -3,7 +3,7 @@
     <AbilityDef>
         <defName>UmAbilityMutantLongjump</defName>
         <label>Narehate longjump</label>
-        <description>Command the narehate to utilize its superhuman physical capabilities to jump to a distant location. Consumes a small amount of brainwashing control duration.</description>
+        <description>Command the narehate to use its superhuman strength to leap to a distant location. The leap spends base control time.</description>
         <iconPath>ui/abilities/longjump</iconPath>
         <uiOrder>0.011</uiOrder>
         <cooldownTicksRange>60</cooldownTicksRange>
@@ -38,7 +38,7 @@
     <AbilityDef>
         <defName>UmAbilityMutantHealing</defName>
         <label>ultrafast healing</label>
-        <description>Stimulates the witch's factor within the controlled narehate to its limit, granting unimaginable regenerative capabilities. This can be used even while unconscious, but consumes a significant amount of brainwashing control duration.</description>
+        <description>Stimulate the narehate's witch factor to reduce incoming damage and speed up healing and regeneration. This ability spends base control time and can be used while downed.</description>
         <abilityClass>UranvManosaba.Contents.Comps.Ability_MutantAbility</abilityClass>
         <iconPath>ui/abilities/ultrahealing</iconPath>
         <uiOrder>0.010</uiOrder>

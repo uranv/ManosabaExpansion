@@ -22,8 +22,8 @@
     
     <!-- <UmHediffMutantDraft.label>征召指令</UmHediffMutantDraft.label> -->
     <!-- <UmHediffMutantDraft.label>Draft command</UmHediffMutantDraft.label> -->
-    <!-- <UmHediffMutantDraft.description>受控残骸征召时会显示特效，佩戴魔女残骸的兜帽时还会获得战斗加成。征召使控制时间的衰减速度加快 50%。</UmHediffMutantDraft.description> -->
-    <!-- <UmHediffMutantDraft.description>A controlled narehate displays a visual effect while drafted and gains combat bonuses when wearing a narehate hood. Drafting makes control time run down 50% faster.</UmHediffMutantDraft.description> -->
+    <!-- <UmHediffMutantDraft.description>魔女的残骸正准备战斗，征召使控制时间的衰减速度加快一倍</UmHediffMutantDraft.description> -->
+    <!-- <UmHediffMutantDraft.description>The narehate is ready for battle. Drafting doubles the rate at which control time runs down.</UmHediffMutantDraft.description> -->
 
     <!-- <UmHediffMutantHealingAbility.label>极速治疗</UmHediffMutantHealingAbility.label> -->
     <!-- <UmHediffMutantHealingAbility.label>Ultrafast healing</UmHediffMutantHealingAbility.label> -->

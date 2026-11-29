@@ -34,8 +34,8 @@
     <!-- <Manosaba_SabbatReason_YukiExists>当前殖民地已存在{YUKI}。</Manosaba_SabbatReason_YukiExists> -->
     <Manosaba_SabbatReason_YukiExists>{YUKI} already exists in the current colony.</Manosaba_SabbatReason_YukiExists>
     <!-- 变种人技能消耗时间 -->
-    <!-- <Manosaba_MutantAbility_Cost>消耗控制时间：{0}天</Manosaba_MutantAbility_Cost> -->
-    <Manosaba_MutantAbility_Cost>Consumes control duration: {0} days</Manosaba_MutantAbility_Cost>
+    <!-- <Manosaba_MutantAbility_Cost>消耗控制时间：{0} 天</Manosaba_MutantAbility_Cost> -->
+    <Manosaba_MutantAbility_Cost>Control time cost: {0} days</Manosaba_MutantAbility_Cost>
     <!-- <Manosaba_MutantAbility_NotMutant>{0_labelShort}不是魔女残骸。</Manosaba_MutantAbility_NotMutant> -->
     <Manosaba_MutantAbility_NotMutant>{0_labelShort} is not a narehate of a witch.</Manosaba_MutantAbility_NotMutant>
     <!-- <Manosaba_MutantAbility_NotEnoughTime>{0_labelShort}剩余的控制时间不足。</Manosaba_MutantAbility_NotEnoughTime> -->

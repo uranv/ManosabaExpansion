@@ -18,7 +18,7 @@
     <!-- 魔女安息儀式：禁止原因 -->
     <Manosaba_SabbatReason_YukiExists>當前殖民地已存在{YUKI}。</Manosaba_SabbatReason_YukiExists>
     <!-- 變種人技能消耗時間 -->
-    <Manosaba_MutantAbility_Cost>消耗控制時間：{0}天</Manosaba_MutantAbility_Cost>
+    <Manosaba_MutantAbility_Cost>消耗控制時間：{0} 天</Manosaba_MutantAbility_Cost>
     <Manosaba_MutantAbility_NotMutant>{0_labelShort}不是魔女殘骸。</Manosaba_MutantAbility_NotMutant>
     <Manosaba_MutantAbility_NotEnoughTime>{0_labelShort}剩餘的控制時間不足。</Manosaba_MutantAbility_NotEnoughTime>
 </LanguageData>
