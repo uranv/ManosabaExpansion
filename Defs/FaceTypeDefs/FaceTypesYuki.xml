@@ -25,4 +25,12 @@
         <shader>Map/CutoutComplex</shader>
         <colorMode>whiteColor</colorMode>
     </FacialAnimation.EyeballTypeDef>
+
+    <FacialAnimation.EmotionTypeDef MayRequire="Nals.FacialAnimation">
+        <defName>UmFAEmotionYuki</defName>
+        <raceName>UmThingRaceYuki</raceName>
+        <gender>Female</gender>
+        <texPath>things/pawn/humanlike/yuki/fa/Emotions/Yuki</texPath>
+        <shader>Map/Transparent</shader>
+    </FacialAnimation.EmotionTypeDef>
 </Defs>

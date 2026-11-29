@@ -25,6 +25,6 @@ public class PawnRenderNode_HairBack : PawnRenderNode_Hair
         }
 
         return GraphicDatabase.Get<Graphic_Multi>(extension.texPathBack,
-            hairDef.overrideShaderTypeDef?.Shader ?? ShaderDatabase.CutoutHair, Vector2.one, ColorFor(pawn));
+            ShaderDatabase.Cutout, Vector2.one, ColorFor(pawn));
     }
 }

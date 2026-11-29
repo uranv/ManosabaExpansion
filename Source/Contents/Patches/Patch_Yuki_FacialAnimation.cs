@@ -18,17 +18,22 @@ internal static class YukiFacialAnimation
             return;
 
         // Limit FA's choices for Yuki and keep the original Def instances.
-        foreach (var (part, defName) in new[]
+        foreach (var (part, defNames) in new[]
                  {
-                     ("Brow", "BrowNormal"),
-                     ("Mouth", "MouthNormal"),
-                     ("Skin", "SkinNormal"),
-                     ("Emotion", "EmotionNormal"),
-                     ("LidOption", "LidOptionNormal")
+                     ("Brow", new[] { "BrowFutuuMayu", "BrowNormal" }),
+                     ("Mouth", new[] { "MouthNormal" }),
+                     ("Skin", new[] { "SkinNormal" }),
+                     ("LidOption", new[] { "LidOptionNormal" })
                  })
         {
             var defType = generatorType.Assembly.GetType($"FacialAnimation.{part}TypeDef");
-            if (defType == null || GenDefDatabase.GetDefSilentFail(defType, defName) is not { } faceType)
+            if (defType == null)
+                continue;
+
+            var faceType = defNames
+                .Select(defName => GenDefDatabase.GetDefSilentFail(defType, defName))
+                .FirstOrDefault(def => def != null);
+            if (faceType == null)
                 continue;
 
             var choices = AccessTools.Field(generatorType.MakeGenericType(defType), "raceFaceTypeList");
