@@ -152,8 +152,8 @@
     <ManosabaSettings_NBw_title>なれはて洗脳の儀式の設定</ManosabaSettings_NBw_title>
     <!-- <ManosabaSettings_NBw_mutantFullCircle>• 魔女残骸基础控制时长上限：{0} 天</ManosabaSettings_NBw_mutantFullCircle> -->
     <ManosabaSettings_NBw_mutantFullCircle>• 魔女のなれはての基礎制御時間上限：{0} 日</ManosabaSettings_NBw_mutantFullCircle>
-    <!-- <ManosabaSettings_NBw_mutantFullCircle_Desc_1>- 洗脑仪式最多可提供这么多基础控制时间。面具和征召会改变时间的衰减速度。</ManosabaSettings_NBw_mutantFullCircle_Desc_1> -->
-    <ManosabaSettings_NBw_mutantFullCircle_Desc_1>- 洗脳の儀式で得られる基礎制御時間の上限です。仮面と徴兵状態によって、制御時間の減少速度が変わります。</ManosabaSettings_NBw_mutantFullCircle_Desc_1>
+    <!-- <ManosabaSettings_NBw_mutantFullCircle_Desc_1>- 洗脑仪式最多可提供这么多基础控制时间。兜帽和征召会改变时间的衰减速度。</ManosabaSettings_NBw_mutantFullCircle_Desc_1> -->
+    <ManosabaSettings_NBw_mutantFullCircle_Desc_1>- 洗脳の儀式で得られる基礎制御時間の上限です。フードと徴兵状態によって、制御時間の減少速度が変わります。</ManosabaSettings_NBw_mutantFullCircle_Desc_1>
     <!-- <ManosabaSettings_NBw_mutantFullCircle_Desc_2>- 拥有魔女残骸状态的生物可通过仪式"魔女残骸洗脑"在一定时间内转化为可受控的对象</ManosabaSettings_NBw_mutantFullCircle_Desc_2> -->
     <ManosabaSettings_NBw_mutantFullCircle_Desc_2>- 魔女のなれはて状態にある生物は、「なれはて洗脳の儀式」を通じて一定期間制御可能な対象に変換できます。</ManosabaSettings_NBw_mutantFullCircle_Desc_2>
     <!-- <ManosabaSettings_NBw_mutantFullCircle_Desc_3>- 再次举行仪式可补充基础控制时间，最高可补至这个上限。</ManosabaSettings_NBw_mutantFullCircle_Desc_3> -->

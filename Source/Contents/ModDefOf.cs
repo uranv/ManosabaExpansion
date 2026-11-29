@@ -39,8 +39,8 @@ public static class ModDefOf
     public static ThingDef UmThingCrystallizedEye;
     public static ThingDef UmThingRaceYuki;
     public static ThingDef UmThingApparelYukiDress;
-    public static ThingDef UmThingApparelNarehateMask;
-    public static ThingDef UmThingApparelNarehateMantle;
+    public static ThingDef UmThingApparelNarehateHood;
+    public static ThingDef UmThingApparelNarehateRobe;
     public static ThingDef UmThingWeaponSimpleSpear;
     public static ThingDef UmThingWeaponRitualSword;
     public static ThingDef UmThingWeaponRitualSwordReplica;

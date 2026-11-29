@@ -78,7 +78,7 @@
         <maxSeverity>1.0</maxSeverity>
         <comps>
             <li Class="UranvManosaba.Contents.Comps.HediffCompProperties_Countdown_Mutant">
-                <DraftFactor>1.5</DraftFactor>
+                <DraftFactor>2</DraftFactor>
             </li>
         </comps>
     </HediffDef>
@@ -86,7 +86,7 @@
     <HediffDef>
         <defName>UmHediffMutantDraft</defName>
         <label>draft command</label>
-        <description>A controlled narehate displays a visual effect while drafted and gains combat bonuses when wearing a narehate mask. Drafting makes control time run down 50% faster.</description>
+        <description>A controlled narehate displays a visual effect while drafted and gains combat bonuses when wearing a narehate hood. Drafting makes control time run down 50% faster.</description>
         <hediffClass>HediffWithComps</hediffClass>
         <defaultLabelColor>(0.52, 1, 0.95)</defaultLabelColor>
         <isBad>false</isBad>

@@ -11,7 +11,7 @@ public class CompProperties_MutantAbilityCost : CompProperties_AbilityEffect
     public bool AllowedWhileDowned = false;
 
     public float ControlTimeCost(Pawn pawn) => BaseControlTimeCost *
-        (pawn.apparel?.GetDirectlyHeldThings().Contains(ModDefOf.UmThingApparelNarehateMantle) == true ? 0.5f : 1f);
+        (pawn.apparel?.GetDirectlyHeldThings().Contains(ModDefOf.UmThingApparelNarehateRobe) == true ? 0.5f : 1f);
 
     public CompProperties_MutantAbilityCost()
     {

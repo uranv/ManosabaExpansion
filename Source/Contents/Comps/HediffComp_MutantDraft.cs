@@ -25,7 +25,7 @@ public class HediffComp_MutantDraft : HediffComp
         if (ShouldApply(pawn))
         {
             var hediff = pawn.health.GetOrAddHediff(def);
-            var severity = Comp_NarehateMask.IsWornBy(pawn) ? def.stages[1].minSeverity : def.initialSeverity;
+            var severity = Comp_NarehateHood.IsWornBy(pawn) ? def.stages[1].minSeverity : def.initialSeverity;
             if (hediff.Severity != severity) hediff.Severity = severity;
         }
         else if (pawn.health.hediffSet.GetFirstHediffOfDef(def) is { } existingHediff)

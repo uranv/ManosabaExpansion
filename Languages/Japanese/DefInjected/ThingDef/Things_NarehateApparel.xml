@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <UmThingApparelNarehateMask.label>なれはての仮面</UmThingApparelNarehateMask.label>
-    <UmThingApparelNarehateMask.description>ほかの頭部装備を覆うバイオフェライト製の仮面。制御下のなれはてが着用すると、制御時間の減少が25%遅くなり、徴兵中は戦闘能力が向上します。防具としての効果はありません。</UmThingApparelNarehateMask.description>
-    <UmThingApparelNarehateMantle.label>なれはての外套</UmThingApparelNarehateMantle.label>
-    <UmThingApparelNarehateMantle.description>ほかの胴体の衣服を覆うバイオフェライト製の外套。制御下のなれはてが着用すると、能力の使用で消費する制御時間が半分になります。防具としての効果はありません。</UmThingApparelNarehateMantle.description>
+    <UmThingApparelNarehateHood.label>魔女のなれはてのフード</UmThingApparelNarehateHood.label>
+    <UmThingApparelNarehateHood.description>制御下にある魔女のなれはての標準フード。着用すると能力が強化されます。\n\n装備効果：\n  - 制御時間の減少速度が25%低下する\n  - 徴兵中に戦闘能力が向上する\n  - ほかの頭部装備が表示されなくなる</UmThingApparelNarehateHood.description>
+    <UmThingApparelNarehateRobe.label>魔女のなれはてのローブ</UmThingApparelNarehateRobe.label>
+    <UmThingApparelNarehateRobe.description>制御下にある魔女のなれはての標準ローブ。着用すると能力が強化されます。\n\n装備効果：\n  - 能力の使用で消費する制御時間が半分になる\n  - ほかの胴体装備が表示されなくなる</UmThingApparelNarehateRobe.description>
 </LanguageData>

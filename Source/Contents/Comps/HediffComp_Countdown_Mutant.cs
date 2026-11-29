@@ -33,7 +33,7 @@ public class HediffComp_Countdown_Mutant : HediffComp
     private const int TickInterval = 600; // 基础 Tick 间隔
     private const float UpdatesPerDay = 60000f / TickInterval; // 每更新频率
     private float DecayFactor => (Pawn.Drafted ? Props.DraftFactor : 1f) *
-                                 (Comp_NarehateMask.IsWornBy(Pawn) ? 0.75f : 1f);
+                                 (Comp_NarehateHood.IsWornBy(Pawn) ? 0.75f : 1f);
     private float TickChange => DecayFactor / (ManosabaMod.Settings.MutantFullCircle * UpdatesPerDay);
     public override void CompPostTickInterval(ref float severityAdjustment, int delta)
     {

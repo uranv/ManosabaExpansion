@@ -13,10 +13,10 @@
     <UmHediffMutantCountdown.description>这只魔女的残骸目前处于被洗脑的状态，直到失控…</UmHediffMutantCountdown.description>
     
     <UmHediffMutantDraft.label>征召指令</UmHediffMutantDraft.label>
-    <UmHediffMutantDraft.description>受控残骸征召时会显示特效，佩戴残骸面具时还会获得战斗加成。征召使控制时间的衰减速度加快 50%。</UmHediffMutantDraft.description>
+    <UmHediffMutantDraft.description>魔女的残骸正准备战斗，征召使控制时间的衰减速度加快一倍</UmHediffMutantDraft.description>
 
     <UmHediffMutantHealingAbility.label>极速愈疗</UmHediffMutantHealingAbility.label>
-    <UmHediffMutantHealingAbility.description>体内的魔女因子被激发至极限，获得了超乎想象的自愈能力。</UmHediffMutantHealingAbility.description>
+    <UmHediffMutantHealingAbility.description>体内的魔女因子被激发至极限，获得了超乎想象的自愈能力</UmHediffMutantHealingAbility.description>
 
 
 </LanguageData>

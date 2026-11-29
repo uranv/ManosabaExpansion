@@ -8,6 +8,6 @@
     <!-- 物品 -->
     <!-- <UmThingApparelYukiDress.label>大魔女的裙子</UmThingApparelYukiDress.label> -->
     <!-- <UmThingApparelYukiDress.label>Great Witch's dress</UmThingApparelYukiDress.label> -->
-    <!-- <UmThingApparelYukiDress.description>雪，大魔女的常用装扮。</UmThingApparelYukiDress.description> -->
-    <!-- <UmThingApparelYukiDress.description>The usual attire of Yuki, the Great Witch.</UmThingApparelYukiDress.description> -->
+    <!-- <UmThingApparelYukiDress.description>大魔女月代雪的常用装扮。\n\n装备效果：\n  - 隐藏其他身体装备</UmThingApparelYukiDress.description> -->
+    <!-- <UmThingApparelYukiDress.description>The usual attire of Yuki Tsukishiro, the Great Witch.\n\nEquipment effects:\n  - Hides other body apparel</UmThingApparelYukiDress.description> -->
 </LanguageData>

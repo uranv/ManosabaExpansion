@@ -3,7 +3,7 @@
     <ThingDef ParentName="ApparelBase">
         <defName>UmThingApparelYukiDress</defName>
         <label>Yuki's dress</label>
-        <description>The usual attire of Yuki, the Great Witch.</description>
+        <description>The usual attire of Yuki Tsukishiro, the Great Witch.\n\nEquipment effects:\n  - Hides other body apparel</description>
         <smeltable>false</smeltable>
         <useHitPoints Inherit="False">False</useHitPoints>
         <graphicData>
@@ -20,10 +20,6 @@
             <MarketValue>0</MarketValue>
             <Flammability>0</Flammability>
             <EquipDelay>1</EquipDelay>
-            <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
-            <ArmorRating_Blunt>1.0</ArmorRating_Blunt>
-            <ArmorRating_Heat>1.0</ArmorRating_Heat>
-            <Insulation_Cold>16</Insulation_Cold>
             <DeteriorationRate>0</DeteriorationRate>
         </statBases>
         <equippedStatOffsets>
@@ -39,13 +35,16 @@
                 <li>Waist</li>
                 <li>Arms</li>
                 <li>Legs</li>
+                <li>UmBodyPartGroupNarehateBody</li>
             </bodyPartGroups>
             <layers>
-                <li>Overhead</li>
-                <li>OnSkin</li>
-                <li>Middle</li>
-                <li>Shell</li>
+                <li>UmApparelLayerNarehateOverlay</li>
             </layers>
+            <drawData>
+                <dataNorth>
+                    <layer>88</layer>
+                </dataNorth>
+            </drawData>
             <!-- 帽饰由发型贴图提供，专属裙装保留头发显示。 -->
             <renderSkipFlags>
                 <li>Beard</li>

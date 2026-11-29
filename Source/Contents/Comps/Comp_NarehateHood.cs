@@ -2,18 +2,18 @@ using Verse;
 
 namespace UranvManosaba.Contents.Comps;
 
-public class CompProperties_NarehateMask : CompProperties
+public class CompProperties_NarehateHood : CompProperties
 {
-    public CompProperties_NarehateMask()
+    public CompProperties_NarehateHood()
     {
-        compClass = typeof(Comp_NarehateMask);
+        compClass = typeof(Comp_NarehateHood);
     }
 }
 
-public class Comp_NarehateMask : ThingComp
+public class Comp_NarehateHood : ThingComp
 {
     internal static bool IsWornBy(Pawn pawn) =>
-        pawn.apparel?.GetDirectlyHeldThings().Contains(ModDefOf.UmThingApparelNarehateMask) == true;
+        pawn.apparel?.GetDirectlyHeldThings().Contains(ModDefOf.UmThingApparelNarehateHood) == true;
 
     public override void Notify_Equipped(Pawn pawn)
     {

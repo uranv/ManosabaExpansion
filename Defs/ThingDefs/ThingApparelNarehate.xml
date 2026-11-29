@@ -2,7 +2,7 @@
 <Defs>
     <ApparelLayerDef>
         <defName>UmApparelLayerNarehateOverlay</defName>
-        <label>narehate overlay</label>
+        <label>witch appearance</label>
         <drawOrder>600</drawOrder>
     </ApparelLayerDef>
 
@@ -54,9 +54,9 @@
     </ThingDef>
 
     <ThingDef ParentName="UmApparelNarehateBase">
-        <defName>UmThingApparelNarehateMask</defName>
-        <label>narehate mask</label>
-        <description>A bioferrite mask that conceals other headgear. A controlled narehate wearing it loses control time 25% more slowly and gains combat bonuses while drafted. The mask offers no armor protection.</description>
+        <defName>UmThingApparelNarehateHood</defName>
+        <label>narehate hood</label>
+        <description>The standard hood for controlled narehates. It enhances the wearer’s abilities.\n\nEquipment effects:\n  - Slows control time decay by 25%\n  - Improves combat abilities while drafted\n  - Hides other headgear</description>
         <graphicData>
             <texPath>things/pawn/humanlike/apparel/NarehateMask/NarehateMask_south</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -69,7 +69,7 @@
             <WorkToMake>1800</WorkToMake>
         </statBases>
         <comps>
-            <li Class="UranvManosaba.Contents.Comps.CompProperties_NarehateMask" />
+            <li Class="UranvManosaba.Contents.Comps.CompProperties_NarehateHood" />
         </comps>
         <apparel>
             <bodyPartGroups>
@@ -77,7 +77,7 @@
             </bodyPartGroups>
             <renderNodeProperties>
                 <li>
-                    <debugLabel>Narehate mask</debugLabel>
+                    <debugLabel>Narehate hood</debugLabel>
                     <workerClass>PawnRenderNodeWorker_Apparel_Head</workerClass>
                     <parentTagDef>ApparelHead</parentTagDef>
                     <texPath>things/pawn/humanlike/apparel/NarehateMask/NarehateMask</texPath>
@@ -88,11 +88,11 @@
     </ThingDef>
 
     <ThingDef ParentName="UmApparelNarehateBase">
-        <defName>UmThingApparelNarehateMantle</defName>
-        <label>narehate mantle</label>
-        <description>A bioferrite mantle that conceals other body apparel. It halves the control time a controlled narehate spends on abilities. The mantle offers no armor protection.</description>
+        <defName>UmThingApparelNarehateRobe</defName>
+        <label>narehate robe</label>
+        <description>The standard robe for controlled narehates. It enhances the wearer’s abilities.\n\nEquipment effects:\n  - Halves the control time spent on abilities\n  - Hides other body apparel</description>
         <graphicData>
-            <texPath>things/pawn/humanlike/apparel/NarehateMantle/NarehateMantle_south</texPath>
+            <texPath>things/pawn/humanlike/apparel/NarehateMantle/NarehateMantle_Thin_south</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <costList>
@@ -108,10 +108,10 @@
             </bodyPartGroups>
             <renderNodeProperties>
                 <li>
-                    <debugLabel>Narehate mantle</debugLabel>
-                    <workerClass>UranvManosaba.Contents.Visuals.PawnRenderNodeWorker_NarehateMantle</workerClass>
+                    <debugLabel>Narehate robe</debugLabel>
+                    <workerClass>UranvManosaba.Contents.Visuals.PawnRenderNodeWorker_NarehateRobe</workerClass>
                     <parentTagDef>ApparelBody</parentTagDef>
-                    <texPath>things/pawn/humanlike/apparel/NarehateMantle/NarehateMantle</texPath>
+                    <texPath>things/pawn/humanlike/apparel/NarehateMantle/NarehateMantle_Thin</texPath>
                     <baseLayer>48</baseLayer>
                 </li>
             </renderNodeProperties>

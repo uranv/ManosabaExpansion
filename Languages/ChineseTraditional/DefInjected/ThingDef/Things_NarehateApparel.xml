@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <UmThingApparelNarehateMask.label>殘骸面具</UmThingApparelNarehateMask.label>
-    <UmThingApparelNarehateMask.description>用活鐵製成的面具，可遮住其他頭部服裝。受控殘骸戴上後，控制時間的衰減速度降低 25%，徵召時獲得戰鬥加成。面具不提供護甲。</UmThingApparelNarehateMask.description>
-    <UmThingApparelNarehateMantle.label>殘骸斗篷</UmThingApparelNarehateMantle.label>
-    <UmThingApparelNarehateMantle.description>用活鐵製成的斗篷，可遮住其他身體服裝。受控殘骸穿上後，使用技能消耗的控制時間減半。斗篷不提供護甲。</UmThingApparelNarehateMantle.description>
+    <UmThingApparelNarehateHood.label>魔女殘骸的兜帽</UmThingApparelNarehateHood.label>
+    <UmThingApparelNarehateHood.description>受控制的魔女殘骸的制式兜帽，提供一定強化效果。\n\n裝備效果：\n  - 控制時間的衰減速度降低 25%\n  - 徵召時強化戰鬥能力\n  - 隱藏其他頭部裝備</UmThingApparelNarehateHood.description>
+    <UmThingApparelNarehateRobe.label>魔女殘骸的長袍</UmThingApparelNarehateRobe.label>
+    <UmThingApparelNarehateRobe.description>受控制的魔女殘骸的制式長袍，提供一定強化效果。\n\n裝備效果：\n  - 技能消耗的控制時間減半\n  - 隱藏其他身體裝備</UmThingApparelNarehateRobe.description>
 </LanguageData>
